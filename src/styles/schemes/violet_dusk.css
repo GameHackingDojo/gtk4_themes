@@ -1,0 +1,32 @@
+/* ============================================================
+   Violet Dusk — deep purples, rich and moody
+   ============================================================ */
+:root {
+  --bg-main: #ede8f5;
+  --bg-secondary: #e0d8f0;
+  --fg-main: #1a1028;
+  --fg-secondary: #5a3a80;
+  --accent: #7c3aed;
+  --accent-fg: #ffffff;
+  --danger: color-mix(in oklab, #c0392b, var(--fg-secondary) 20%);
+  --border: color-mix(in oklab, var(--bg-secondary), var(--bg-main) 50%);
+  --bg-disabled: #d0c8e4;
+  --fg-disabled: #9878c0;
+  --icon-color: #120e1e;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-main: #120e1e;
+    --bg-secondary: #1a1428;
+    --fg-main: #ede8ff;
+    --fg-secondary: #9878c0;
+    --accent: #a066ff;
+    --accent-fg: #120e1e;
+    --danger: color-mix(in oklab, #ff5252, var(--fg-secondary) 20%);
+    --border: color-mix(in oklab, var(--bg-secondary), var(--bg-main) 50%);
+    --bg-disabled: #161020;
+    --fg-disabled: #3e2860;
+    --icon-color: #ede8f5;
+  }
+}

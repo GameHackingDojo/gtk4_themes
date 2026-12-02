@@ -1,0 +1,32 @@
+/* ============================================================
+   Copper & Ash — warm greys with copper accent
+   ============================================================ */
+:root {
+  --bg-main: #f0ece8;
+  --bg-secondary: #e5ddd8;
+  --fg-main: #201816;
+  --fg-secondary: #6a5048;
+  --accent: #b05c30;
+  --accent-fg: #ffffff;
+  --danger: color-mix(in oklab, #aa1a1a, var(--fg-secondary) 20%);
+  --border: color-mix(in oklab, var(--bg-secondary), var(--bg-main) 50%);
+  --bg-disabled: #d8ccc8;
+  --fg-disabled: #a08880;
+  --icon-color: #1a1614;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-main: #1a1614;
+    --bg-secondary: #231e1c;
+    --fg-main: #f0e8e0;
+    --fg-secondary: #a08878;
+    --accent: #d0743a;
+    --accent-fg: #1a1614;
+    --danger: color-mix(in oklab, #ff5252, var(--fg-secondary) 20%);
+    --border: color-mix(in oklab, var(--bg-secondary), var(--bg-main) 50%);
+    --bg-disabled: #1e1916;
+    --fg-disabled: #584030;
+    --icon-color: #f0ece8;
+  }
+}

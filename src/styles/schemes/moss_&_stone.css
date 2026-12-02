@@ -1,0 +1,32 @@
+/* ============================================================
+   Moss & Stone — muted olive greens, natural
+   ============================================================ */
+:root {
+  --bg-main: #eeeee0;
+  --bg-secondary: #e2e2ce;
+  --fg-main: #1e2010;
+  --fg-secondary: #5a6040;
+  --accent: #7a8c2a;
+  --accent-fg: #ffffff;
+  --danger: color-mix(in oklab, #c03020, var(--fg-secondary) 20%);
+  --border: color-mix(in oklab, var(--bg-secondary), var(--bg-main) 50%);
+  --bg-disabled: #d2d2bc;
+  --fg-disabled: #909070;
+  --icon-color: #151810;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-main: #151810;
+    --bg-secondary: #1e2218;
+    --fg-main: #e8ecd8;
+    --fg-secondary: #909870;
+    --accent: #a0b83a;
+    --accent-fg: #151810;
+    --danger: color-mix(in oklab, #ff5252, var(--fg-secondary) 20%);
+    --border: color-mix(in oklab, var(--bg-secondary), var(--bg-main) 50%);
+    --bg-disabled: #191c12;
+    --fg-disabled: #404820;
+    --icon-color: #eeeee0;
+  }
+}

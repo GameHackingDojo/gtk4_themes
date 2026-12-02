@@ -1,0 +1,32 @@
+/* ============================================================
+   THEME 6: Sand
+   ============================================================ */
+:root {
+  --bg-main: #f5f0e8;
+  --bg-secondary: #ede5d5;
+  --fg-main: #2c2015;
+  --fg-secondary: #7a6050;
+  --accent: #c07840;
+  --accent-fg: #ffffff;
+  --danger: color-mix(in oklab, #c0392b, var(--fg-secondary) 20%);
+  --border: color-mix(in oklab, var(--bg-secondary), var(--bg-main) 50%);
+  --bg-disabled: #ddd5c0;
+  --fg-disabled: #a89070;
+  --icon-color: #1a1510;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-main: #1a1510;
+    --bg-secondary: #251d15;
+    --fg-main: #f0e8d8;
+    --fg-secondary: #a89070;
+    --accent: #e0904a;
+    --accent-fg: #1a1510;
+    --danger: color-mix(in oklab, #ff5252, var(--fg-secondary) 20%);
+    --border: color-mix(in oklab, var(--bg-secondary), var(--bg-main) 50%);
+    --bg-disabled: #1f1a12;
+    --fg-disabled: #5a4830;
+    --icon-color: #f5f0e8;
+  }
+}

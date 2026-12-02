@@ -1,0 +1,33 @@
+/* ============================================================
+   THEME 1: Midnight Navy
+   bg-main and bg-secondary fixed for dark, tinted light variant
+   ============================================================ */
+:root {
+  --bg-main: #dde2ee;
+  --bg-secondary: #cdd5e5;
+  --fg-main: #111422;
+  --fg-secondary: #3a4060;
+  --accent: #3a6aee;
+  --accent-fg: #ffffff;
+  --danger: color-mix(in oklab, #d12e3e, var(--fg-secondary) 20%);
+  --border: color-mix(in oklab, var(--bg-secondary), var(--bg-main) 50%);
+  --bg-disabled: #bec5d8;
+  --fg-disabled: #8890aa;
+  --icon-color: #111422;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-main: #111422;
+    --bg-secondary: #1a1e2b;
+    --fg-main: #e8eaf0;
+    --fg-secondary: #8a90a0;
+    --accent: #5b8cff;
+    --accent-fg: #ffffff;
+    --danger: color-mix(in oklab, #e0555f, var(--fg-secondary) 20%);
+    --border: color-mix(in oklab, var(--bg-secondary), var(--bg-main) 50%);
+    --bg-disabled: #181b28;
+    --fg-disabled: #4a5060;
+    --icon-color: #dde2ee;
+  }
+}

@@ -1,0 +1,32 @@
+/* ============================================================
+   Teal Fog — muted teals, soft and airy
+   ============================================================ */
+:root {
+  --bg-main: #e8f2f0;
+  --bg-secondary: #d8ebe8;
+  --fg-main: #0e2020;
+  --fg-secondary: #3a6860;
+  --accent: #1a9080;
+  --accent-fg: #ffffff;
+  --danger: color-mix(in oklab, #c0392b, var(--fg-secondary) 20%);
+  --border: color-mix(in oklab, var(--bg-secondary), var(--bg-main) 50%);
+  --bg-disabled: #c8e0dc;
+  --fg-disabled: #70a8a0;
+  --icon-color: #0c1a18;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-main: #0c1a18;
+    --bg-secondary: #122220;
+    --fg-main: #d8f0ee;
+    --fg-secondary: #60a098;
+    --accent: #20b8a8;
+    --accent-fg: #0c1a18;
+    --danger: color-mix(in oklab, #ff5252, var(--fg-secondary) 20%);
+    --border: color-mix(in oklab, var(--bg-secondary), var(--bg-main) 50%);
+    --bg-disabled: #101e1c;
+    --fg-disabled: #284845;
+    --icon-color: #e8f2f0;
+  }
+}

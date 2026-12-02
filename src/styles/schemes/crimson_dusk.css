@@ -1,0 +1,32 @@
+/* ============================================================
+   THEME 2: Crimson Dusk
+   ============================================================ */
+:root {
+  --bg-main: #eedada;
+  --bg-secondary: #e0c8c8;
+  --fg-main: #1a0a0e;
+  --fg-secondary: #6a3040;
+  --accent: #a02020;
+  --accent-fg: #ffffff;
+  --danger: color-mix(in oklab, #cc0000, var(--fg-secondary) 20%);
+  --border: color-mix(in oklab, var(--bg-secondary), var(--bg-main) 50%);
+  --bg-disabled: #d4bcbc;
+  --fg-disabled: #aa8888;
+  --icon-color: #1a1014;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-main: #1a1014;
+    --bg-secondary: #241519;
+    --fg-main: #f0e0e0;
+    --fg-secondary: #a08080;
+    --accent: #c0392b;
+    --accent-fg: #ffffff;
+    --danger: color-mix(in oklab, #ff6b6b, var(--fg-secondary) 20%);
+    --border: color-mix(in oklab, var(--bg-secondary), var(--bg-main) 50%);
+    --bg-disabled: #1f1316;
+    --fg-disabled: #5a3535;
+    --icon-color: #eedada;
+  }
+}

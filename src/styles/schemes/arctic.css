@@ -1,0 +1,32 @@
+/* ============================================================
+   THEME 5: Arctic
+   ============================================================ */
+:root {
+  --bg-main: #eef2f7;
+  --bg-secondary: #dde4ef;
+  --fg-main: #1a2233;
+  --fg-secondary: #5a6a88;
+  --accent: #2979ff;
+  --accent-fg: #ffffff;
+  --danger: color-mix(in oklab, #d32f2f, var(--fg-secondary) 20%);
+  --border: color-mix(in oklab, var(--bg-secondary), var(--bg-main) 50%);
+  --bg-disabled: #d0d8e8;
+  --fg-disabled: #9aaabb;
+  --icon-color: #141c28;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-main: #141c28;
+    --bg-secondary: #1c2535;
+    --fg-main: #dde8f8;
+    --fg-secondary: #7a90b8;
+    --accent: #4d94ff;
+    --accent-fg: #ffffff;
+    --danger: color-mix(in oklab, #ff5252, var(--fg-secondary) 20%);
+    --border: color-mix(in oklab, var(--bg-secondary), var(--bg-main) 50%);
+    --bg-disabled: #181f2e;
+    --fg-disabled: #3a4e6a;
+    --icon-color: #eef2f7;
+  }
+}

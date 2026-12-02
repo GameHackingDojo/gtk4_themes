@@ -1,0 +1,32 @@
+/* ============================================================
+   Slate Ocean — cool blue-greens, professional
+   ============================================================ */
+:root {
+  --bg-main: #e8eef5;
+  --bg-secondary: #d5e0ee;
+  --fg-main: #0f1f2c;
+  --fg-secondary: #4a6880;
+  --accent: #1a7a9a;
+  --accent-fg: #ffffff;
+  --danger: color-mix(in oklab, #c0392b, var(--fg-secondary) 20%);
+  --border: color-mix(in oklab, var(--bg-secondary), var(--bg-main) 50%);
+  --bg-disabled: #c8d5e2;
+  --fg-disabled: #7a9aaa;
+  --icon-color: #0f1a22;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-main: #0f1a22;
+    --bg-secondary: #162030;
+    --fg-main: #d8eaf5;
+    --fg-secondary: #6a90a8;
+    --accent: #2aa8cc;
+    --accent-fg: #0f1a22;
+    --danger: color-mix(in oklab, #ff5252, var(--fg-secondary) 20%);
+    --border: color-mix(in oklab, var(--bg-secondary), var(--bg-main) 50%);
+    --bg-disabled: #131c26;
+    --fg-disabled: #2e5060;
+    --icon-color: #e8eef5;
+  }
+}
