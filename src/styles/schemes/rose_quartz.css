@@ -1,0 +1,32 @@
+/* ============================================================
+   Rose Quartz — soft pinks, warm and gentle
+   ============================================================ */
+:root {
+  --bg-main: #f8eeee;
+  --bg-secondary: #f0e0e2;
+  --fg-main: #2c1018;
+  --fg-secondary: #804050;
+  --accent: #c04468;
+  --accent-fg: #ffffff;
+  --danger: color-mix(in oklab, #aa1010, var(--fg-secondary) 20%);
+  --border: color-mix(in oklab, var(--bg-secondary), var(--bg-main) 50%);
+  --bg-disabled: #e4ccd0;
+  --fg-disabled: #b08890;
+  --icon-color: #1e1015;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-main: #1e1015;
+    --bg-secondary: #281520;
+    --fg-main: #f5e0e8;
+    --fg-secondary: #b07880;
+    --accent: #e0607a;
+    --accent-fg: #1e1015;
+    --danger: color-mix(in oklab, #ff5252, var(--fg-secondary) 20%);
+    --border: color-mix(in oklab, var(--bg-secondary), var(--bg-main) 50%);
+    --bg-disabled: #221318;
+    --fg-disabled: #5a2a35;
+    --icon-color: #f8eeee;
+  }
+}

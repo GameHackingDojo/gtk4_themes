@@ -1,0 +1,30 @@
+:root {
+  --bg-main: #eaeef2;
+  --bg-secondary: #dce2ea;
+  --fg-main: #141820;
+  --fg-secondary: #732633;
+  /*--fg-secondary: #485870;*/
+  --accent: #8c182c;
+  --accent-fg: #ffffff;
+  --danger: color-mix(in oklab, #b33a42, var(--fg-secondary) 20%);
+  --border: color-mix(in oklab, var(--bg-secondary), var(--bg-main) 50%);
+  --bg-disabled: #ccd4de;
+  --fg-disabled: #8898aa;
+  --icon-color: #10141a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-main: #10141a;
+    --bg-secondary: #181e28;
+    --fg-main: #dce8f5;
+    /*--fg-secondary: #6878a0;*/
+    --fg-secondary: #934663;
+    --accent-fg: #10141a;
+    --danger: color-mix(in oklab, #d1555f, var(--fg-secondary) 20%);
+    --border: color-mix(in oklab, var(--bg-secondary), var(--bg-main) 50%);
+    --bg-disabled: #141820;
+    --fg-disabled: #2a3a50;
+    --icon-color: #eaeef2;
+  }
+}

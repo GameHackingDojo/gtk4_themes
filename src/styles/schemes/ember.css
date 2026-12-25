@@ -1,0 +1,32 @@
+/* ============================================================
+   Ember — deep oranges and charcoal, high contrast warm
+   ============================================================ */
+:root {
+  --bg-main: #f5ece0;
+  --bg-secondary: #ecddd0;
+  --fg-main: #201008;
+  --fg-secondary: #784030;
+  --accent: #d04010;
+  --accent-fg: #ffffff;
+  --danger: color-mix(in oklab, #aa0a0a, var(--fg-secondary) 20%);
+  --border: color-mix(in oklab, var(--bg-secondary), var(--bg-main) 50%);
+  --bg-disabled: #e0cfc0;
+  --fg-disabled: #b08868;
+  --icon-color: #1a1008;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-main: #1a1008;
+    --bg-secondary: #241508;
+    --fg-main: #f5e0d0;
+    --fg-secondary: #b07858;
+    --accent: #f06030;
+    --accent-fg: #1a1008;
+    --danger: color-mix(in oklab, #ff5252, var(--fg-secondary) 20%);
+    --border: color-mix(in oklab, var(--bg-secondary), var(--bg-main) 50%);
+    --bg-disabled: #1e1208;
+    --fg-disabled: #5a3020;
+    --icon-color: #f5ece0;
+  }
+}

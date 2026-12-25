@@ -1,0 +1,32 @@
+/* ============================================================
+   THEME 3: Forest
+   ============================================================ */
+:root {
+  --bg-main: #d8ead8;
+  --bg-secondary: #c5d8c5;
+  --fg-main: #0e1a0e;
+  --fg-secondary: #3a5a3a;
+  --accent: #2e7d32;
+  --accent-fg: #ffffff;
+  --danger: color-mix(in oklab, #cc2200, var(--fg-secondary) 20%);
+  --border: color-mix(in oklab, var(--bg-secondary), var(--bg-main) 50%);
+  --bg-disabled: #bdd0bd;
+  --fg-disabled: #7a9a7a;
+  --icon-color: #111a14;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-main: #111a14;
+    --bg-secondary: #182010;
+    --fg-main: #d8ecd8;
+    --fg-secondary: #7a9e7a;
+    --accent: #4caf50;
+    --accent-fg: #0a1a0a;
+    --danger: color-mix(in oklab, #ff5252, var(--fg-secondary) 20%);
+    --border: color-mix(in oklab, var(--bg-secondary), var(--bg-main) 50%);
+    --bg-disabled: #151c15;
+    --fg-disabled: #3a5a3a;
+    --icon-color: #d8ead8;
+  }
+}

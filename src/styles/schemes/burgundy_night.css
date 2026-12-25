@@ -1,0 +1,32 @@
+/* ============================================================
+   THEME 7: Burgundy Night
+   ============================================================ */
+:root {
+  --bg-main: #e8d8dc;
+  --bg-secondary: #ddc8ce;
+  --fg-main: #1c0a10;
+  --fg-secondary: #6a3040;
+  --accent: #8c182c;
+  --accent-fg: #ffffff;
+  --danger: color-mix(in oklab, #e05000, var(--fg-secondary) 20%);
+  --border: color-mix(in oklab, var(--bg-secondary), var(--bg-main) 50%);
+  --bg-disabled: #d0bcc2;
+  --fg-disabled: #a08088;
+  --icon-color: #111422;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-main: #111422;
+    --bg-secondary: #1c2125;
+    --fg-main: #f0e0e4;
+    --fg-secondary: #9a8088;
+    --accent: #8c182c;
+    --accent-fg: #ffffff;
+    --danger: color-mix(in oklab, #e05000, var(--fg-secondary) 20%);
+    --border: color-mix(in oklab, var(--bg-secondary), var(--bg-main) 50%);
+    --bg-disabled: #161820;
+    --fg-disabled: #4a3038;
+    --icon-color: #e8d8dc;
+  }
+}

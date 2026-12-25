@@ -1,0 +1,32 @@
+/* ============================================================
+   THEME 4: Amber Terminal
+   ============================================================ */
+:root {
+  --bg-main: #f5f0d8;
+  --bg-secondary: #ede5c0;
+  --fg-main: #1a1500;
+  --fg-secondary: #7a6000;
+  --accent: #c08000;
+  --accent-fg: #ffffff;
+  --danger: color-mix(in oklab, #cc2200, var(--fg-secondary) 20%);
+  --border: color-mix(in oklab, var(--bg-secondary), var(--bg-main) 50%);
+  --bg-disabled: #ddd5a8;
+  --fg-disabled: #aa9040;
+  --icon-color: #0d0d00;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-main: #0d0d00;
+    --bg-secondary: #141400;
+    --fg-main: #f5f0d8;
+    --fg-secondary: #997a00;
+    --accent: #ffbf00;
+    --accent-fg: #0d0d00;
+    --danger: color-mix(in oklab, #ff4444, var(--fg-secondary) 20%);
+    --border: color-mix(in oklab, var(--bg-secondary), var(--bg-main) 50%);
+    --bg-disabled: #111100;
+    --fg-disabled: #4a4400;
+    --icon-color: #f5f0d8;
+  }
+}

@@ -1,0 +1,625 @@
+/* ── Custom Classes ── */
+.title-label {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.hex-cell.selected {
+  background: var(--accent);
+  color: var(--accent-fg);
+}
+
+.theme-swatch {
+  min-width: 44px;
+  min-height: 20px;
+  border: 1px solid var(--border, @borders);
+  border-radius: 4px;
+}
+
+.theme-swatch.bg-main { background: var(--bg-main); }
+.theme-swatch.bg-secondary { background: var(--bg-secondary); }
+.theme-swatch.fg-main { background: var(--fg-main); }
+.theme-swatch.fg-secondary { background: var(--fg-secondary); }
+.theme-swatch.accent { background: var(--accent); }
+.theme-swatch.accent-fg { background: var(--accent-fg); }
+.theme-swatch.danger { background: var(--danger); }
+.theme-swatch.border { background: var(--border); }
+.theme-swatch.bg-disabled { background: var(--bg-disabled); }
+.theme-swatch.fg-disabled { background: var(--fg-disabled); }
+.theme-swatch.icon-color { background: var(--icon-color); }
+
+.scan-changed {
+  color: var(--accent);
+  font-weight: bold;
+}
+
+.addr-module {
+  color: var(--accent);
+  font-weight: bold;
+}
+
+.theme-icon {
+  color: var(--icon-color);
+}
+
+button > box .theme-icon {
+  color: inherit;
+}
+
+button > image,
+button > stack > image {
+  color: var(--icon-color);
+}
+
+windowcontrols > button.image-button > image {
+  color: var(--fg-main);
+}
+
+/* ── Focus ── */
+* {
+  outline-color: var(--accent);
+
+  /*border-color: var(--border);*/
+}
+
+/* ── Windows / surfaces ── */
+window {
+  background-color: var(--bg-main);
+  color: var(--fg-main);
+}
+
+headerbar {
+  background: var(--bg-secondary);
+  border-color: var(--border, @borders);
+}
+
+.titlebar.horizontal {
+  background: var(--bg-main);
+}
+
+/* ── Buttons ── */
+button,
+button.text-button,
+button.flat {
+  /*background-color: var(--bg-secondary);*/
+  background: var(--bg-secondary);
+  color: var(--fg-main);
+  border-color: var(--border, @borders);
+  transition: all 200ms cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  transition-duration: 300ms;
+}
+
+button:hover {
+  /*background-color: var(--accent);*/
+  background: var(--bg-main);
+  /*color: var(--accent);*/
+}
+
+button:disabled,
+button.text-button:disabled {
+  background-color: var(--bg-disabled);
+  color: var(--fg-disabled);
+  border-color: var(--bg-disabled);
+}
+
+button.destructive-action {
+  background-color: var(--danger);
+  color: var(--accent-fg);
+}
+
+button.destructive-action:active {
+  background-color: color-mix(in oklab, var(--danger), black 15%);
+}
+
+label.error {
+  color: var(--danger);
+}
+
+button.image-button:hover {
+  background-color: var(--bg-main);
+}
+
+windowcontrols > button.image-button:hover {
+  background-color: rgba(0, 0, 0, 0);
+}
+
+button:hover:not(:disabled):not(:checked) > image,
+button:hover:not(:disabled):not(:checked) > stack > image {
+  color: var(--accent);
+}
+
+button:active,
+button.image-button:active {
+  background: var(--accent);
+  color: var(--accent-fg);
+  transition-duration: 50ms;
+}
+
+button:active:not(:disabled):not(:checked) > image,
+button:active:not(:disabled):not(:checked) > stack > image {
+  color: var(--accent-fg);
+}
+
+windowcontrols > button.image-button:active,
+windowcontrols > button.image-button.keyboard-activating {
+  background: var(--bg-main);
+  color: var(--fg-main);
+}
+
+windowcontrols > button.image-button:active:not(:disabled) image {
+  color: var(--fg-main);
+}
+
+/* ── Segmented mode selector ── */
+.mode-group > button {
+  border-radius: 0;
+  border-right-width: 0;
+}
+
+.mode-group > button:first-child {
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+}
+
+.mode-group > button:last-child {
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+  border-right-width: 1px;
+}
+
+.mode-group > button:checked,
+.mode-group > button:checked:hover {
+  background: var(--accent);
+  color: var(--accent-fg);
+}
+
+.mode-group > button:checked label {
+  color: var(--accent-fg);
+}
+
+.mode-group > button:checked:active {
+  background: color-mix(in oklab, var(--accent), black 15%);
+}
+
+/* ── Inputs ── */
+entry,
+textview,
+spinbutton {
+  background-color: var(--bg-secondary);
+  color: var(--fg-main);
+  border-color: var(--border);
+}
+
+entry:focus,
+textview:focus {
+  border-color: var(--accent);
+}
+
+entry:disabled,
+textview:disabled,
+spinbutton:disabled {
+  background-color: var(--bg-disabled);
+  color: var(--fg-disabled);
+  border-color: var(--bg-disabled);
+}
+
+/* ── Placeholder text ── */
+entry placeholder {
+  color: var(--fg-secondary);
+}
+
+/* ── Text selection ── */
+text selection {
+  background-color: var(--accent);
+  color: var(--accent-fg);
+}
+
+/* ── Checkboxes / radio ── */
+checkbutton check,
+radiobutton radio {
+  background-image: none;
+  background-color: var(--bg-secondary);
+  border-color: var(--border);
+}
+
+checkbutton check:checked,
+radiobutton radio:checked {
+  background-image: none;
+  background-color: var(--accent);
+  color: var(--accent-fg);
+  border-color: var(--accent);
+}
+
+checkbutton check:hover {
+  color: var(--bg-main);
+}
+
+/* The Default theme's dash-symbolic.svg path starts at x=3 in a 14px canvas,
+   so when it is rendered (recolored + scaled) into the 16px -gtk-icon-size box
+   the glyph lands ~1px left of center. The 14/16 scale factor turns that 1px
+   into a 1.14px shift; counter it so the dash sits exactly centered. */
+checkbutton check:indeterminate,
+radiobutton radio:indeterminate {
+  -gtk-icon-transform: translate(1.14px, 0);
+}
+
+checkbutton:disabled check,
+radiobutton:disabled radio {
+  background-image: none;
+  background-color: var(--bg-disabled);
+  border-color: var(--bg-disabled);
+}
+
+checkbutton:disabled,
+radiobutton:disabled {
+  color: var(--fg-disabled);
+}
+
+switch slider {
+  background: var(--bg-secondary);
+}
+
+switch {
+  background-color: var(--bg-main);
+  border-color: var(--border, @borders);
+}
+
+switch:checked {
+  background-color: var(--accent);
+}
+
+/* ── Popovers / menus ── */
+popover,
+menu {
+  border-color: var(--border);
+}
+
+popover.emoji-picker scrolledwindow.view {
+  background: transparent;
+  color: inherit;
+}
+
+popover.emoji-picker emoji:focus,
+popover.emoji-picker emoji:hover {
+  background: var(--accent);
+  color: var(--accent-fg);
+}
+
+list,
+list row,
+popover contents,
+popover listview,
+popover listview row {
+  background-color: var(--bg-secondary);
+  color: var(--fg-main);
+}
+
+list row:hover,
+popover listview row:hover {
+  background-color: var(--bg-disabled);
+}
+
+list row:selected,
+popover listview row:selected {
+  background-color: var(--accent);
+  color: var(--accent-fg);
+}
+
+list row:selected label.dim-label,
+popover listview row:selected label.dim-label {
+  color: var(--fg-main);
+}
+
+/* A dropdown shows its selected item as a row inside its own button, so the
+   row must not paint a card over the button's hover highlight. */
+dropdown > button > box > stack > row,
+dropdown > button > box > stack > row.activatable:hover {
+  background: transparent;
+}
+
+/* ── TreeView / ColumnView / ListView ── */
+treeview,
+treeview row,
+columnview,
+columnview row,
+listview,
+listview row {
+  background-color: var(--bg-secondary);
+  color: var(--fg-main);
+}
+
+treeview row:hover,
+columnview row:hover,
+listview row:hover {
+  background-color: var(--bg-disabled);
+}
+
+treeview row:selected,
+columnview row:selected,
+listview row:selected {
+  background-color: var(--accent);
+  color: var(--accent-fg);
+}
+
+treeview row:selected label.dim-label,
+columnview row:selected label.dim-label,
+listview row:selected label.dim-label {
+  color: var(--fg-main);
+}
+
+treeview:selected,
+columnview:selected,
+listview:selected {
+  background-color: var(--accent);
+}
+
+treeview view,
+columnview view,
+listview view {
+  background-color: var(--bg-secondary);
+}
+
+treeview header,
+columnview header {
+  background-color: var(--bg-secondary);
+  color: var(--fg-secondary);
+  font-weight: bold;
+  border-bottom: 1px solid var(--border);
+}
+
+treeview header button,
+columnview header button {
+  background: transparent;
+  color: var(--fg-secondary);
+  font-weight: bold;
+  padding: 6px 12px;
+}
+
+treeview header button:hover,
+columnview header button:hover {
+  background-color: var(--bg-main);
+}
+
+treeview expander,
+columnview expander {
+  color: var(--fg-secondary);
+}
+
+treeview expander:checked,
+columnview expander:checked {
+  color: var(--accent);
+}
+
+popover.menu > arrow {
+  background-color: var(--bg-secondary);
+}
+
+popover.menu modelbutton:hover {
+  background-color: var(--accent);
+}
+
+popover.menu modelbutton:active {
+  background-color: var(--bg-main);
+}
+
+menuitem:hover {
+  background-color: var(--accent);
+  color: var(--accent-fg);
+}
+
+/* ── Progress / scale ── */
+progressbar trough,
+scale trough {
+  background-color: var(--bg-secondary);
+}
+
+progressbar progress,
+scale highlight {
+  background-color: var(--accent);
+  border: none; /* Remove border */
+  outline: none; /* Remove focus outline */
+}
+
+scale slider {
+  background-color: var(--accent);
+}
+
+scale:disabled trough,
+progressbar:disabled trough {
+  background-color: var(--bg-disabled);
+}
+
+scale:disabled highlight,
+scale:disabled slider {
+  background-color: var(--fg-disabled);
+}
+
+/* ── Labels (secondary/muted) ── */
+label.dim-label {
+  color: var(--fg-secondary);
+}
+
+label:disabled {
+  color: var(--fg-disabled);
+}
+
+/* ── Scrollbars ── */
+scrollbar trough {
+  background-color: var(--bg-secondary);
+}
+
+scrollbar slider {
+  background-color: var(--border);
+}
+
+scrollbar slider:hover {
+  background-color: var(--accent);
+}
+
+junction {
+  background: var(--border, @borders);
+}
+
+/* ── Notebook & frames ── */
+notebook header {
+  background-color: var(--bg-secondary);
+  border-color: var(--border, @borders);
+}
+
+notebook tab:hover {
+  background-color: var(--bg-main);
+  box-shadow: inset 0 -3px var(--fg-secondary);
+}
+
+notebook tab:checked {
+  box-shadow: inset 0 -3px var(--accent);
+}
+
+notebook > stack {
+  background: var(--bg-main);
+}
+
+/* The strip's scroll arrows are buttons, not tabs, so they need the button
+   rules spelled out for their own node name; the stock theme would otherwise
+   give them its hover trough while every real button uses the scheme's. */
+notebook > header > tabs > arrow {
+  background: transparent;
+  border-color: transparent;
+  box-shadow: none;
+  color: var(--fg-secondary);
+}
+
+notebook > header > tabs > arrow:hover {
+  background: var(--bg-main);
+  color: var(--accent);
+}
+
+notebook > header > tabs > arrow:active,
+notebook > header > tabs > arrow:checked {
+  background: var(--bg-disabled);
+  color: var(--accent);
+}
+
+notebook > header > tabs > arrow:disabled {
+  background: transparent;
+  color: var(--fg-disabled);
+}
+
+frame,
+.frame {
+  border-color: var(--border, @borders);
+}
+
+/* ── Settings window ── */
+.settings-sidebar {
+  background-color: var(--bg-main);
+  border-right: 1px solid var(--border);
+}
+
+.navigation-sidebar {
+  background: transparent;
+  padding: 6px 8px;
+}
+
+.navigation-sidebar > row {
+  background: transparent;
+  border-radius: 8px;
+  margin: 1px 0;
+  min-height: 22px;
+  padding: 8px 12px;
+}
+
+.navigation-sidebar > row:hover {
+  background-color: var(--bg-disabled);
+}
+
+.navigation-sidebar > row:selected,
+.navigation-sidebar > row:selected:hover {
+  background-color: var(--accent);
+  color: var(--accent-fg);
+}
+
+.navigation-sidebar > row:selected label {
+  color: var(--accent-fg);
+}
+
+.boxed-list {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+list.boxed-list > row {
+  background: transparent;
+  min-height: 24px;
+  padding: 8px 14px;
+}
+
+list.boxed-list > row:not(:last-child) {
+  border-bottom: 1px solid var(--border);
+}
+
+/* Only the rows that do something react to the pointer; a settings row whose
+   control sits in it is not a button. */
+list.boxed-list > row:hover {
+  background: transparent;
+}
+
+list.boxed-list > row.activatable:hover {
+  background-color: var(--bg-disabled);
+}
+
+/* A card whose content scrolls.  The scroller draws the frame, not the list
+   inside it, so the rounded corners stay put while the rows move under them. */
+.boxed-list-scroll {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.boxed-list-scroll list.boxed-list {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+}
+
+.settings-sublist,
+.settings-sublist > row {
+  background: transparent;
+}
+
+list.settings-sublist > row {
+  min-height: 28px;
+  padding: 6px 0;
+}
+
+list.settings-sublist > row:hover {
+  background: transparent;
+}
+
+/* Only pickable rows react: the colour grids' rows are display-only.  The
+   selected rule follows the hover one so the accent survives a hover. */
+list.settings-sublist > row.activatable:hover {
+  background-color: var(--bg-disabled);
+}
+
+list.settings-sublist > row.activatable:selected,
+list.settings-sublist > row.activatable:selected:hover {
+  background-color: var(--accent);
+  color: var(--accent-fg);
+}
+
+paned > separator {
+  background-color: transparent;
+  background-image: image(var(--border, @borders));
+}
+
+paned > separator.wide {
+  background-color: var(--bg-main);
+  background-image: image(var(--border, @borders)), image(var(--border, @borders));
+}
+
+/* ── Separator ── */
+separator {
+  background-color: var(--border, @borders);
+}
